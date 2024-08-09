@@ -2,7 +2,28 @@
 
 A seguir, apresento um guia detalhado para configurar sua estação de trabalho para desenvolver um projeto em Python na disciplina de Teste de Software. Este guia inclui a instalação de ferramentas essenciais como Python, Behave, pytest, unittest, e outras bibliotecas necessárias para o desenvolvimento e teste automatizado de software.
 
-### 1. Instalação do Python
+### 1. Instalação do Git e Repositórios
+
+**Passo 1: Instalar o Git**
+- Se ainda não tiver o Git instalado, faça o download e instale-o:
+  - Windows: [Git for Windows](https://gitforwindows.org/)
+  - macOS: `brew install git`
+  - Linux: `sudo apt-get install git` ou `sudo yum install git`
+
+**Passo 2: Configurar o Git**
+- Configure seu nome de usuário e e-mail:
+  ```bash
+  git config --global user.name "Seu Nome"
+  git config --global user.email "seuemail@exemplo.com"
+  ```
+
+**Passo 3: Clonar e Gerenciar Repositórios**
+- Use o Git para clonar repositórios de projetos e versionar seu código:
+  ```bash
+  git clone https://github.com/fabriciosantana/stsw
+  ```
+
+### 2. Instalação do Python
 
 **Passo 1: Baixar e Instalar o Python**
 - Acesse o site oficial do Python: [python.org](https://www.python.org/downloads/).
@@ -99,28 +120,7 @@ if __name__ == '__main__':
 - Certifique-se de que o ambiente virtual esteja ativado no terminal integrado do VS Code.
 - Configure o VS Code para usar o Python e o ambiente virtual corretamente.
 
-### 5. Instalação do Git e Repositórios
-
-**Passo 1: Instalar o Git**
-- Se ainda não tiver o Git instalado, faça o download e instale-o:
-  - Windows: [Git for Windows](https://gitforwindows.org/)
-  - macOS: `brew install git`
-  - Linux: `sudo apt-get install git` ou `sudo yum install git`
-
-**Passo 2: Configurar o Git**
-- Configure seu nome de usuário e e-mail:
-  ```bash
-  git config --global user.name "Seu Nome"
-  git config --global user.email "seuemail@exemplo.com"
-  ```
-
-**Passo 3: Clonar e Gerenciar Repositórios**
-- Use o Git para clonar repositórios de projetos e versionar seu código:
-  ```bash
-  git clone https://github.com/fabriciosantana/stsw
-  ```
-
-### 6. Configuração e Execução de Testes
+### 5. Configuração e Execução de Testes
 
 **Passo 1: Escrever e Rodar Testes**
 - **Usando unittest**: Escreva seus testes dentro de uma classe que herda de `unittest.TestCase`. Rode os testes executando o arquivo de teste diretamente ou usando o comando:
