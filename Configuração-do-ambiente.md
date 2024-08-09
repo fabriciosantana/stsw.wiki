@@ -170,17 +170,17 @@ if __name__ == '__main__':
 - Para pytest:
   - Execute os testes com pytest, especificando o diretório onde o relatório Allure será gerado:
     ```bash
-    pytest --alluredir=relatorios/allure
+    pytest --alluredir=allure
     ```
 - Para Behave:
   - Execute os testes com Behave, também especificando o diretório do relatório Allure:
     ```bash
-    behave -f allure_behave.formatter:AllureFormatter -o reports/allure
+    behave -f allure_behave.formatter:AllureFormatter -o allure
     ```
 
 **Passo 5: Gerar e Visualizar o Relatório Allure**
 - Para gerar o relatório Allure:
   ```bash
-  allure serve reports/allure
+  allure serve allure
   ```
 - Isso iniciará um servidor local e abrirá o relatório Allure no navegador.
