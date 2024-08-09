@@ -37,16 +37,16 @@ A seguir, apresento um guia detalhado para configurar sua estação de trabalho 
 **Passo 3: Criar um Ambiente Virtual**
 - Navegue até o diretório do seu projeto e crie um ambiente virtual:
   ```bash
-  python -m venv nome_do_ambiente
+  python -m venv .venv
   ```
 - Ative o ambiente virtual:
   - No Windows:
     ```bash
-    nome_do_ambiente\Scripts\activate
+    .venv\Scripts\activate
     ```
   - No macOS/Linux:
     ```bash
-    source nome_do_ambiente/bin/activate
+    source .venv/bin/activate
     ```
 
 ### 3. Instalação do Behave e Outras Bibliotecas de Teste
