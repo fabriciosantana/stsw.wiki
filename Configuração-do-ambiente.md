@@ -123,14 +123,17 @@ if __name__ == '__main__':
 ### 5. Configuração e Execução de Testes
 
 **Passo 1: Escrever e Rodar Testes**
-- **Usando unittest**: Escreva seus testes dentro de uma classe que herda de `unittest.TestCase`. Rode os testes executando o arquivo de teste diretamente ou usando o comando:
+- **Usando behave**: Escreva seus casos de testes em Gherkin dentro do diretório features e simplesmente rode o comando:
   ```bash
-  python -m unittest discover
+  behave
   ```
 - **Usando pytest**: Escreva seus testes em funções e simplesmente rode o comando:
   ```bash
   pytest
   ```
-
+- **Usando unittest**: Escreva seus testes dentro de uma classe que herda de `unittest.TestCase`. Rode os testes executando o arquivo de teste diretamente ou usando o comando:
+  ```bash
+  python -m unittest discover
+  ```
 **Passo 2: Integrar Testes Automatizados no Pipeline**
 - Configure sua integração contínua (CI) para rodar testes automaticamente usando GitHub Actions, GitLab CI/CD, ou outra ferramenta de CI.
