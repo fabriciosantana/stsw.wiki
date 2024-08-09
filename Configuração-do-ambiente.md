@@ -92,7 +92,7 @@ if __name__ == '__main__':
   - Configure as extensões necessárias:
     - **Python**: Para suporte ao desenvolvimento em Python.
     - **Pylance**: Para intellisense e autocompletar.
-    - **Behave**: Para suporte ao BDD com Behave.
+    - **Cucumber**: Para suporte ao BDD com Behave.
     - **pytest**: Para suporte ao framework de testes pytest.
 
 **Passo 2: Configurar o Ambiente no VS Code**
