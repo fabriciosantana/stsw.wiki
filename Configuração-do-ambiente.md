@@ -93,7 +93,6 @@ if __name__ == '__main__':
     - **Python**: Para suporte ao desenvolvimento em Python.
     - **Pylance**: Para intellisense e autocompletar.
     - **Cucumber**: Para suporte ao BDD com Behave.
-    - **pytest**: Para suporte ao framework de testes pytest.
 
 **Passo 2: Configurar o Ambiente no VS Code**
 - Abra o diretório do projeto no VS Code.
@@ -118,7 +117,7 @@ if __name__ == '__main__':
 **Passo 3: Clonar e Gerenciar Repositórios**
 - Use o Git para clonar repositórios de projetos e versionar seu código:
   ```bash
-  git clone https://github.com/seu-repositorio.git
+  git clone https://github.com/fabriciosantana/stsw
   ```
 
 ### 6. Configuração e Execução de Testes
