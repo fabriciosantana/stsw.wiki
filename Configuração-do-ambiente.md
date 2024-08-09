@@ -123,15 +123,15 @@ if __name__ == '__main__':
 ### 6. Configuração e Execução de Testes
 
 **Passo 1: Escrever e Rodar Testes**
-- **Usando behave**: Escreva seus casos de testes em Gherkin dentro do diretório features e simplesmente rode o comando:
+- **Usando behave**: Dentro do diretório dos exercícios, escreva seus casos de testes em Gherkin dentro do diretório features e simplesmente rode o comando:
   ```bash
   behave
   ```
-- **Usando pytest**: Escreva seus testes em funções e simplesmente rode o comando:
+- **Usando pytest**: Dentro do diretório dos exercícios, escreva seus testes em funções e simplesmente rode o comando:
   ```bash
   pytest
   ```
-- **Usando unittest**: Escreva seus testes dentro de uma classe que herda de `unittest.TestCase`. Rode os testes executando o arquivo de teste diretamente ou usando o comando:
+- **Usando unittest**: Dentro do diretório dos exercícios, escreva seus testes dentro de uma classe que herda de `unittest.TestCase`. Rode os testes executando o arquivo de teste diretamente ou usando o comando:
   ```bash
   python -m unittest discover
   ```
@@ -175,12 +175,12 @@ if __name__ == '__main__':
 - Para Behave:
   - Execute os testes com Behave, também especificando o diretório do relatório Allure:
     ```bash
-    behave -f allure_behave.formatter:AllureFormatter -o relatorios/allure
+    behave -f allure_behave.formatter:AllureFormatter -o reports/allure
     ```
 
 **Passo 5: Gerar e Visualizar o Relatório Allure**
 - Para gerar o relatório Allure:
   ```bash
-  allure serve relatorios/allure
+  allure serve reports/allure
   ```
 - Isso iniciará um servidor local e abrirá o relatório Allure no navegador.
