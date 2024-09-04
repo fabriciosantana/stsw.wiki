@@ -3,4 +3,4 @@
 ## Links importantes
 * [Configuração do Ambiente](wiki/Configuração-do-ambiente)
 * [Especificação do Problema do Triângulo](wiki/Especificação-do-Problema-do-Triângulo)
-* [Frameworks de teste]
+* [Frameworks de teste](wiki/frameworks)
