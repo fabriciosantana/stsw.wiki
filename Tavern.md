@@ -1,11 +1,10 @@
 # Tavern 2.11, Gustavo Bee - 16/09/2024
 
 ## Introdução
-* Tavern é um framework que utiliza pytest avançado baseado em testes de API para HTTP, MQTT e outros protocolos.
+* Tavern é um framework que utiliza pytest avançado, linhas de comando e biblioteca em Python para testes automatizados de APIs.
+* Sintaxe baseada em YAML.
+* Suporte a testes de APIs RESTful, bem como APIs baseadas em MQTT.
 * Framework para teste de integração.
-
-
-## Principais Funcionalidades
 * Teste de Caixa Branca.
 
 ## Como utilizar?
