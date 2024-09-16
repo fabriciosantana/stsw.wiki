@@ -9,9 +9,9 @@
 `pip install tavern`
 
 ## Lista de frameworks similares
-* Postman
-* Insomnia 
-* Pyresttest
+* **Postman**: Amplamente utilizada para testar APIs, oferecendo uma interface gráfica rica e intuitiva. Postman permite criar, executar e gerenciar coleções de requisições API, testar suas respostas e colaborar com outras equipes.
+* **Insomnia**: Semelhante ao Postman, Insomnia é uma ferramenta de testes de API com uma interface gráfica fácil de usar. Ele é conhecido por sua simplicidade e velocidade, oferecendo funcionalidades para criar, testar e documentar APIs.
+* **Pyresttest**: Um framework baseado em Python para testes de API que, assim como o Tavern, utiliza definições em YAML para especificar testes. Pyresttest é voltado para testes de carga e performance, permitindo realizar testes complexos de APIs e serviços.
 
 ## Vantagens
 * **Leve de se utilizar**: O Tavern tem uma base de código pequena e utiliza o pytest como motor principal, o que o torna ágil e fácil de integrar com outros projetos.
@@ -28,8 +28,8 @@
 * **Ausência de Monitoramento e Servidores Mock**: O Tavern não oferece funcionalidades nativas para monitoramento de APIs ou servidores mock. Isso pode limitar a capacidade de realizar testes mais complexos que envolvem a simulação de respostas de API ou o monitoramento contínuo das interações da API.
 
 ## Conclusão
-
-
+* O Tavern é uma ferramenta para testes de APIs, que combina a simplicidade de uso com a potência de uma estrutura de testes baseada em pytest. Ao oferecer suporte para uma variedade de protocolos e permitir a definição de testes em YAML.
+* O Tavern é ideal para cenários onde é necessário testar APIs de forma detalhada, abrangendo não apenas os status codes, mas também o conteúdo das respostas e a lógica interna. Ele é particularmente útil para integração em pipelines de CI/CD devido à sua compatibilidade com pytest, facilitando a automação de testes durante o desenvolvimento e implantação.
 
 ## Documentação
 [Tavern](https://tavern.readthedocs.io/en/latest/)
