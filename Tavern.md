@@ -2,6 +2,7 @@
 
 ## Introdução
 * Tavern é um framework que utiliza pytest avançado baseado em testes de API para HTTP, MQTT e outros protocolos.
+* Framework para teste de integração
 
 
 ## Principais Funcionalidades
