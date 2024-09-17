@@ -6,9 +6,52 @@
 * Teste de Caixa Branca.
 
 ## Como utilizar?
-`pip install tavern`
+Link do repositório: [Repositório](https://github.com/gustavobee/teste-tavern)
 
-[Repositório](https://github.com/gustavobee/jogoteca/tree/main)
+### Documentação para utilizar o Tavern em suas aplicações Python.
+
+Siga os passos abaixo para configurar e testar a aplicação Flask utilizando Tavern para testes de API.
+
+### 1. Ativar o Ambiente Virtual
+
+Crie e ative um ambiente virtual para isolar as dependências do projeto.
+
+```bash
+python3 -m venv meu_ambiente_virtual
+source meu_ambiente_virtual/bin/activate
+```
+
+### 2. Instalar as Dependências
+
+Instale o Flask e o Tavern usando o pip.
+
+```bash
+pip install Flask
+pip install tavern
+```
+
+### 3. Rodar o Servidor Usando Flask
+
+Configure a variável de ambiente `FLASK_APP` para apontar para o seu arquivo `server.py` e inicie o servidor Flask.
+
+```bash
+export FLASK_APP=server.py
+flask run
+```
+
+O servidor estará em execução e acessível pelo navegador.
+
+### 4. Rodar os Testes com Tavern
+
+Abra outro terminal para executar os testes enquanto o servidor está em execução.
+
+```bash
+py.test test_minimal.tavern.yaml -v
+```
+
+Certifique-se de que o arquivo `test_minimal.tavern.yaml` esteja configurado corretamente para testar as rotas da sua API.
+
+---
 
 ## Lista de frameworks similares
 * **Postman**: Amplamente utilizada para testar APIs, oferecendo uma interface gráfica rica e intuitiva. Postman permite criar, executar e gerenciar coleções de requisições API, testar suas respostas e colaborar com outras equipes.
