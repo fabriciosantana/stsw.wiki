@@ -51,7 +51,6 @@ py.test test_minimal.tavern.yaml -v
 
 Certifique-se de que o arquivo `test_minimal.tavern.yaml` esteja configurado corretamente para testar as rotas da sua API.
 
----
 
 ## Lista de frameworks similares
 * **Postman**: Amplamente utilizada para testar APIs, oferecendo uma interface gráfica rica e intuitiva. Postman permite criar, executar e gerenciar coleções de requisições API, testar suas respostas e colaborar com outras equipes.
