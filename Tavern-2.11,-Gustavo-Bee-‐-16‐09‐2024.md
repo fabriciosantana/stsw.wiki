@@ -8,6 +8,8 @@
 ## Como utilizar?
 `pip install tavern`
 
+[Repositório](https://github.com/gustavobee/jogoteca/tree/main)
+
 ## Lista de frameworks similares
 * **Postman**: Amplamente utilizada para testar APIs, oferecendo uma interface gráfica rica e intuitiva. Postman permite criar, executar e gerenciar coleções de requisições API, testar suas respostas e colaborar com outras equipes.
 * **Insomnia**: Semelhante ao Postman, Insomnia é uma ferramenta de testes de API com uma interface gráfica fácil de usar. Ele é conhecido por sua simplicidade e velocidade, oferecendo funcionalidades para criar, testar e documentar APIs.
