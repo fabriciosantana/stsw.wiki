@@ -1,6 +1,6 @@
 # Documentação para Executar Testes com Gauge e Taiko
 
-Esta documentação descreve o processo para configurar e executar testes utilizando Gauge e Taiko. Siga os passos abaixo para garantir que seu ambiente esteja corretamente configurado e os testes possam ser executados com sucesso. [Link repositorio] (https://github.com/Jtavora/seminario_teste?tab=readme-ov-file)
+Esta documentação descreve o processo para configurar e executar testes utilizando Gauge e Taiko. Siga os passos abaixo para garantir que seu ambiente esteja corretamente configurado e os testes possam ser executados com sucesso. [Link repositorio](https://github.com/Jtavora/seminario_teste?tab=readme-ov-file)
 
 ## Passo 1: Instalar o Node.js
 
