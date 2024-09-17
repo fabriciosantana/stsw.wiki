@@ -49,6 +49,7 @@ class MeuTeste(HttpUser):
     @task
     def acessar_homepage(self):
         self.client.get("/")  # Simula um GET na página inicial
+```
 
 ### 2. Explicando o código:
 - `HttpUser`: Classe base para definir os usuários virtuais.
