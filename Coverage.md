@@ -45,3 +45,7 @@ Comandos básicos:
 ```bash
 coverage run -m pytest
 coverage report
+
+Gerar relatório HTML:
+```bash
+coverage html
