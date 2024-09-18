@@ -6,7 +6,9 @@
 * Teste de Caixa Cinza.
 
 ## Como utilizar?
-Link do repositório: [Repositório](https://github.com/gustavobee/teste-tavern)
+Link do repositório 1: [Repositório 1](https://github.com/gustavobee/teste-tavern)
+
+Link do repositório 2: [Repositório 2](https://github.com/gustavobee/teste-frutas/tree/main)
 
 ### Documentação para utilizar o Tavern em suas aplicações Python.
 
@@ -46,10 +48,10 @@ O servidor estará em execução e acessível pelo navegador.
 Abra outro terminal para executar os testes enquanto o servidor está em execução.
 
 ```bash
-py.test test_minimal.tavern.yaml -v
+py.test test_server.tavern.yaml -v
 ```
 
-Certifique-se de que o arquivo `test_minimal.tavern.yaml` esteja configurado corretamente para testar as rotas da sua API.
+Certifique-se de que o arquivo `test_server.tavern.yaml` esteja configurado corretamente para testar as rotas da sua API.
 
 
 ## Lista de frameworks similares
