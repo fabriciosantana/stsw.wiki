@@ -3,7 +3,7 @@
 * Sintaxe baseada em YAML.
 * Suporte a testes de APIs RESTful, bem como APIs baseadas em MQTT.
 * Framework para teste de integração.
-* Teste de Caixa Branca.
+* Teste de Caixa Cinza.
 
 ## Como utilizar?
 Link do repositório: [Repositório](https://github.com/gustavobee/teste-tavern)
