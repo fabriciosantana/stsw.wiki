@@ -4,5 +4,5 @@
 * [SQLMap](wiki/teste-seguranca/SQLMap)
 * [XSSStrike](wiki/teste-seguranca/XSSStrike)
 * [SSRFMap](wiki/teste-seguranca/SSRFMap)
-* [Trivy](wiki/teste-seguranca/Trivy)
+* [Trivy](wiki/Trivy-‐-Vitor-Souza)
 * [OWASP Depency-Check](wiki/teste-seguranca/OWASP-Depency-Check)
