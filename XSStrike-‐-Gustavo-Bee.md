@@ -5,7 +5,7 @@ XXStrike é uma ferramenta de código aberto projetada para realizar testes auto
 
 ## O que é XSS?
 
-**Cross-Site Scripting (XSS)** é um tipo de vulnerabilidade que permite a um atacante injetar scripts maliciosos em páginas web visualizadas por outros usuários. Esses scripts podem roubar informações, manipular sessões, redirecionar usuários ou realizar outros ataques prejudiciais.
+**Cross-Site Scripting (XSS)** é um tipo de vulnerabilidade que permite a um atacante injetar scripts maliciosos em páginas web visualizadas por outros usuários. Geralmente esses scripts são escritos em JavaScript e podem roubar informações, manipular sessões, redirecionar usuários ou realizar outros ataques prejudiciais.
 
 ## Funcionalidades da XXStrike
 
