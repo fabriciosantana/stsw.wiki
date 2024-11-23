@@ -1,5 +1,5 @@
 
-# XXStrike
+# XXStrike - 3.0.5
 
 XXStrike é uma ferramenta de código aberto projetada para realizar testes automatizados de injeção de **Cross-Site Scripting (XSS)** em aplicações web. Ela é útil para profissionais de segurança e desenvolvedores que desejam identificar e corrigir vulnerabilidades XSS em suas aplicações de forma rápida e eficiente.
 
