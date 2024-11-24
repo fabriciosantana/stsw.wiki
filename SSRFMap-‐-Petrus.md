@@ -58,23 +58,23 @@ Execute a ferramenta:
 python3 ssrfmap.py
 ```
 
-## Exemplo de Uso
-# Escaneamento básico:
+# Exemplo de Uso
+## Escaneamento básico:
 ```bash
 python3 ssrfmap.py -u "http://example.com/vulnerable-endpoint?url="
 ```
 
-# Definindo cabeçalhos personalizados:
+## Definindo cabeçalhos personalizados:
 ```bash
 python3 ssrfmap.py -u "http://example.com" --headers '{"User-Agent": "SSRFMap"}'
 ```
 
-# Escaneamento de portas internas:
+## Escaneamento de portas internas:
 ```bash
 python3 ssrfmap.py -u "http://example.com" --scan
 ```
 
-# Usando payloads personalizados:
+## Usando payloads personalizados:
 Crie um arquivo com seus payloads e forneça o caminho:
 ```bash
 python3 ssrfmap.py -u "http://example.com" --payloads custom_payloads.txt
