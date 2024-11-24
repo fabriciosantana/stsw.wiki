@@ -46,17 +46,17 @@ Clone o repositório:
 ```bash
 git clone https://github.com/swisskyrepo/SSRFmap.git
 cd SSRFmap
-```bash
+```
 
 Instale as dependências:
 ```bash
 pip install -r requirements.txt
-```bash
+```
 
 Execute a ferramenta:
 ```bash
 python3 ssrfmap.py
-```bash
+```
 
 ## Exemplo de Uso
 # Escaneamento básico:
