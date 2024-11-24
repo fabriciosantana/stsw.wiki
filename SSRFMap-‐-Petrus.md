@@ -87,5 +87,11 @@ python3 ssrfmap.py -u "http://example.com" --payloads custom_payloads.txt
  
 ---
 
+## Autor  
+[swisskyrepo](https://github.com/swisskyrepo)  
+
+## Licença  
+MIT  
+
 
 
