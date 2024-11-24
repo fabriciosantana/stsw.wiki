@@ -86,6 +86,6 @@ XXStrike é uma ferramenta de código aberto projetada para realizar testes auto
 
 ---
 
-**Autor:** [[s0md3v](https://github.com/s0md3v)](https://github.com/s0md3v)  
+**Autor:** [[s0md3v](https://github.com/s0md3v)]
 **Licença:** MIT
 
