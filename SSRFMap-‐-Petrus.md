@@ -82,8 +82,8 @@ python3 ssrfmap.py -u "http://example.com" --payloads custom_payloads.txt
 ---
 
 ## Recursos Adicionais  
-- **[Documentação Oficial](https://github.com/swisskyrepo/SSRFmap) 
-- **[OWASP SSRF Prevention Cheat Sheet](https://owasp.org/www-community/attacks/Server_Side_Request_Forgery) 
+- [Documentação Oficial](https://github.com/swisskyrepo/SSRFmap) 
+- [OWASP SSRF Prevention Cheat Sheet](https://owasp.org/www-community/attacks/Server_Side_Request_Forgery) 
  
 ---
 
