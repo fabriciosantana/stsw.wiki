@@ -81,7 +81,7 @@ XXStrike é uma ferramenta de código aberto projetada para realizar testes auto
 
 ### Recursos Adicionais
 
-- [[Documentação Oficial](https://github.com/s0md3v/XXStrike)]
+- [[Documentação Oficial](https://github.com/s0md3v/XSStrike)]
 - [[OWASP XSS Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/XSS_Prevention_Cheat_Sheet.html)]
 
 ---
