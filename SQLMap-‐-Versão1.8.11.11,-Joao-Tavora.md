@@ -35,7 +35,7 @@ SQLmap é uma ferramenta baseada em Python, o que significa que você precisa te
    ```bash
    git clone --depth 1 https://github.com/sqlmapproject/sqlmap.git sqlmap-dev
    cd sqlmap-dev
-   python3 sqlmap.py --help
+   python3 sqlmap.py -hh
    ```
 
 ## Principais Funcionalidades
