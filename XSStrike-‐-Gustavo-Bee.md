@@ -74,7 +74,7 @@ XXStrike é uma ferramenta de código aberto projetada para realizar testes auto
 4. **Adicionando payloads personalizados:**
    Crie um arquivo de payload e informe o caminho:
    ```bash
-   python3 xxstrike.py -u "http://example.com" --payloads custom_payloads.txt
+   python3 xxstrike.py -u "http://example.com" --path custom_payloads.txt
    ```
 
 ---
