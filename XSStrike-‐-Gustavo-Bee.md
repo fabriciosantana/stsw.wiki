@@ -61,17 +61,12 @@ XXStrike é uma ferramenta de código aberto projetada para realizar testes auto
    python3 xxstrike.py -u "http://example.com/search?q=test"
    ```
 
-2. **Uso com cookies:**
-   ```bash
-   python3 xxstrike.py -u "http://example.com" --cookie "sessionid=123456"
-   ```
-
-3. **Testando com fuzzer:**
+2. **Testando com fuzzer:**
    ```bash
    python3 xxstrike.py -u "http://example.com" --fuzzer 
    ```
 
-4. **Adicionando payloads personalizados:**
+3. **Adicionando payloads personalizados:**
    Crie um arquivo de payload e informe o caminho:
    ```bash
    python3 xxstrike.py -u "http://example.com" --path custom_payloads.txt
