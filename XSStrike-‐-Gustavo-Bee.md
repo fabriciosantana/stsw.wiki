@@ -66,9 +66,9 @@ XXStrike é uma ferramenta de código aberto projetada para realizar testes auto
    python3 xxstrike.py -u "http://example.com" --cookie "sessionid=123456"
    ```
 
-3. **Testando apenas um vetor específico:**
+3. **Testando com fuzzer:**
    ```bash
-   python3 xxstrike.py -u "http://example.com" --fuzz reflected
+   python3 xxstrike.py -u "http://example.com" --fuzzer 
    ```
 
 4. **Adicionando payloads personalizados:**
